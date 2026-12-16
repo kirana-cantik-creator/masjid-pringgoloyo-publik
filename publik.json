@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-16T13:52:38.540Z",
+ "diperbarui": "2026-12-16T14:02:53.786Z",
  "data": {
   "profil": {
    "nama": "Masjid Pringgoloyo",
@@ -9,6 +9,28 @@
    "peta": "https://share.google/4LVbZurU6oBgGOz3S",
    "telepon": "",
    "sejarah": "Masjid modern "
+  },
+  "jadwal_cfg": {
+   "mode": "otomatis",
+   "lat": "7.890178",
+   "lng": "111.409443",
+   "tz": "7",
+   "manual": {},
+   "koreksi": {
+    "subuh": 0,
+    "terbit": 0,
+    "zuhur": 0,
+    "asar": 0,
+    "magrib": 0,
+    "isya": 0
+   },
+   "iqamah": {
+    "subuh": 10,
+    "zuhur": 10,
+    "asar": 10,
+    "magrib": 10,
+    "isya": 10
+   }
   },
   "pengumuman": [
    {
