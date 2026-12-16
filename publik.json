@@ -1,7 +1,15 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-16T13:51:38.434Z",
+ "diperbarui": "2026-12-16T13:52:38.540Z",
  "data": {
+  "profil": {
+   "nama": "Masjid Pringgoloyo",
+   "alamat": "Jalan Sulawesi, Dusun Bentong, Kecamatan Kauman, Kabupaten Ponorogo, Jawa Timur 63451",
+   "tahun": "",
+   "peta": "https://share.google/4LVbZurU6oBgGOz3S",
+   "telepon": "",
+   "sejarah": "Masjid modern "
+  },
   "pengumuman": [
    {
     "id": 1797395665301,
