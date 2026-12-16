@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-16T14:09:11.103Z",
+ "diperbarui": "2026-12-16T14:09:56.278Z",
  "data": {
   "profil": {
    "nama": "Masjid Pringgoloyo",
@@ -46,6 +46,11 @@
    {
     "nama": "Pak IMAM",
     "jabatan": "Ketua",
+    "periode": ""
+   },
+   {
+    "nama": "Pak muazin",
+    "jabatan": "Muazin",
     "periode": ""
    }
   ]
