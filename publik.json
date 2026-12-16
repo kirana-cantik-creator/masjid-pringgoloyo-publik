@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-16T14:02:53.786Z",
+ "diperbarui": "2026-12-16T14:03:50.703Z",
  "data": {
   "profil": {
    "nama": "Masjid Pringgoloyo",
@@ -25,11 +25,11 @@
     "isya": 0
    },
    "iqamah": {
-    "subuh": 10,
-    "zuhur": 10,
-    "asar": 10,
-    "magrib": 10,
-    "isya": 10
+    "subuh": 5,
+    "zuhur": 5,
+    "asar": 5,
+    "magrib": 5,
+    "isya": 5
    }
   },
   "pengumuman": [
