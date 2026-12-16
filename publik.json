@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-16T14:15:14.651Z",
+ "diperbarui": "2026-12-16T14:17:07.247Z",
  "data": {
   "profil": {
    "nama": "Masjid Pringgoloyo",
@@ -44,12 +44,12 @@
    },
    {
     "id": 1797430506327,
-    "judul": "hari raya idul Fitri ",
-    "jenis": "Hari besar Islam",
+    "judul": "Sholat Idul Fitri ",
+    "jenis": "Lainnya",
     "tanggal": "2027-03-10",
     "jam": "06:00",
     "pemateri": "",
-    "catatan": ""
+    "catatan": "sholat idul Fitri "
    }
   ],
   "pengumuman": [
