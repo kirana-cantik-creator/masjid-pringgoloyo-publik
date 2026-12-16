@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-16T14:03:50.703Z",
+ "diperbarui": "2026-12-16T14:09:11.103Z",
  "data": {
   "profil": {
    "nama": "Masjid Pringgoloyo",
@@ -42,6 +42,12 @@
     "tingkat": "Biasa"
    }
   ],
-  "pengurus": []
+  "pengurus": [
+   {
+    "nama": "Pak IMAM",
+    "jabatan": "Ketua",
+    "periode": ""
+   }
+  ]
  }
 }
