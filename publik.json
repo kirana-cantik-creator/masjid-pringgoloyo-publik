@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-16T14:10:32.705Z",
+ "diperbarui": "2026-12-16T14:13:29.987Z",
  "data": {
   "profil": {
    "nama": "Masjid Pringgoloyo",
@@ -32,6 +32,17 @@
     "isya": 5
    }
   },
+  "kegiatan": [
+   {
+    "id": 1797430402635,
+    "judul": "SHOLAT TARAWIH ",
+    "jenis": "Lainnya",
+    "tanggal": "2026-12-16",
+    "jam": "19:01",
+    "pemateri": "",
+    "catatan": "sholat tarawih berjamaah "
+   }
+  ],
   "pengumuman": [
    {
     "id": 1797395665301,
