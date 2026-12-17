@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "diperbarui": "2026-12-16T14:24:56.372Z",
+ "diperbarui": "2026-12-17T03:40:21.526Z",
  "data": {
   "profil": {
    "nama": "Masjid Pringgoloyo",
@@ -60,6 +60,13 @@
     "tanggal": "2026-12-16",
     "berakhir": "2026-12-31",
     "tingkat": "Biasa"
+   }
+  ],
+  "ticker": [
+   {
+    "id": 1797478813913,
+    "teks": "Mari semangat sholat berjamaah dimasjid PRINGGOLOYO ",
+    "berakhir": "2026-12-31"
    }
   ],
   "pengurus": [
